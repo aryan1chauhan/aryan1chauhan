@@ -18,7 +18,9 @@
 class AryanChauhan:
     def __init__(self):
         self.name = "Aryan Chauhan"
-        self.role = "AI Systems Engineer & Full-Stack Developer"
+        self.role = "AI & Full-Stack Developer"
+        self.education = "B.Tech CSE, Uttarakhand Technical University (UTU)"
+        self.seeking = "SDE / AI Engineering Internships"
         self.location = "Roorkee, India"
         self.focus_areas = [
             "Autonomous Multi-Agent Systems & Swarms",
@@ -110,20 +112,28 @@ class AryanChauhan:
       <p><b>Smart real-time emergency medical dispatch & hospital routing system.</b> Evaluates live patient stability and hospital capability matrices, computing dynamic traffic-aware ETAs via WebSockets and ORS to optimize ambulance dispatch and minimize critical transport latency.</p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">💸 RupeeSync — Expense Splitter</h3>
+      <p align="center">
+        <a href="https://github.com/aryan1chauhan/Easy-one">
+          <img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+        </a>
+        <a href="https://easy-one-coral.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-2EA043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+        </a>
+      </p>
+      <p><b>Group expense tracker for 2–10 people in ₹.</b> Simplifies settlements to the minimum number of transactions, with spending analytics, per-friend breakdowns, an immutable audit log, optional Firebase Auth + Firestore sync with offline fallback, and zero-dependency Node.js test suites.</p>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📊 Activity & Engineering Metrics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Contributions-2%2C788%2B-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions">
-  <img src="https://img.shields.io/badge/Current%20Streak-100%20Days%20Unbroken%20%F0%9F%94%A5-FF6B6B?style=for-the-badge&logo=fire&logoColor=white" alt="Current Streak">
-  <img src="https://img.shields.io/badge/Engineering%20Rhythm-Daily%20Commits-2EA043?style=for-the-badge&logo=git&logoColor=white" alt="Rhythm">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aryan1chauhan/aryan1chauhan/main/assets/streak.svg" alt="GitHub Streak" width="49%">
+  <img src="https://streak-stats.demolab.com?user=aryan1chauhan&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="49%">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan1chauhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" width="49%">
 </p>
 
@@ -144,7 +154,7 @@ class AryanChauhan:
 </p>
 
 <p align="center">
-  <b>💬 Open to collaborations on Agentic AI, Speech Systems, Multi-Agent Swarms, and Hackathons!</b>
+  <b>💬 Open to SDE / AI engineering internships. Also happy to collaborate on Agentic AI and Speech Systems.</b>
 </p>
 
 ---
